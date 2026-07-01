@@ -1,21 +1,16 @@
-MIT License
 
-Copyright (c) 2026 Lionel
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Szerzői jog (c) 2026 Lionel
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Ezennel ingyenesen engedélyezett bármely személy számára, aki megszerzi a
+szoftver és a kapcsolódó dokumentációs fájlok (a "Szoftver") másolatát, hogy korlátozás nélkül
+foglalkozzon a Szoftverrel, beleértve korlátozás nélkül a
+Szoftver másolatainak használatára, másolására, módosítására, egyesítésére, közzétételére, terjesztésére, allicencbe adására és/vagy értékesítésére vonatkozó jogokat, és hogy engedélyezze a Szoftvert birtokló személyek számára, hogy ezt
+a következő feltételek mellett tegyék:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+A fenti szerzői jogi nyilatkozatot és ezt az engedélyezési nyilatkozatot a Szoftver összes
+példányában vagy jelentős részében szerepeltetni kell.
+
+A SZOFTVERT "JELENLEGI ÁLLAPOTBAN", BÁRMILYEN KIFEJEZETT VAGY VÉLELMEZETT GARANCIA NÉLKÜL BIZTOSÍTJUK, BELEÉRTVE, DE NEM KIZÁRÓLAGOSAN AZ ELADHATÓSÁGRA, EGY ADOTT CÉLRA VALÓ ALKALMASSÁGRA ÉS A JOGOK MEGSÉRTÉSÉNEK TISZTÁRA VONATKOZÓ GARANCIÁKAT. A SZERZŐK VAGY A SZERZŐI JOG TULAJDONOSAINEK SEMMILYEN ESETBEN SEMMILYEN IGÉNYÉRT, KÁRÉRT VAGY EGYÉB
+FELELŐSSÉGÉRT, AKÁR SZERZŐDÉSES, SZERZŐDÉSEN KÍVÜLI VAGY EGYÉB KERESETBŐL SZÁRMAZIK, AMELY A SZOFTVERBŐL, A SZOFTVER HASZNÁLATÁBÓL VAGY EGYÉB ÜGYLETEIBŐL ERED, AZZAL KAPCSOLATBAN
+KERÜL.
